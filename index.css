@@ -1,0 +1,129 @@
+ /* Reset default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #ed8eec, #8f98a9);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container */
+.stopwatch-container {
+  background:rgb(228, 225, 220);
+  padding: 30px;
+  border-radius: 15px;
+  width: 95%;
+  max-width: 400px;
+  box-shadow: 0 6px 18px rgba(226, 4, 93, 0.25);
+  text-align: center;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #23171f;
+}
+
+/* Display time */
+.display {
+  font-size: 2.8rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #cb62b8;
+  letter-spacing: 2px;
+}
+
+/* Buttons */
+.buttons {
+  margin-bottom: 20px;
+}
+
+button {
+  background: #e104b5;
+  color: #d8d0d0;
+  border: none;
+  padding: 10px 18px;
+  margin: 6px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.3s;
+  min-width: 80px;
+}
+
+button:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+#startStopBtn {
+  background: #d161d7;
+}
+
+#resetBtn {
+  background: #d161d7;
+}
+
+#lapBtn {
+  background: #d161d7;
+}
+
+/* Laps */
+h2 {
+  margin: 15px 0;
+  color: #2c3e50;
+}
+
+.laps {
+  list-style: none;
+  max-height: 200px;
+  overflow-y: auto;
+  text-align: left;
+  border-top: 1px solid #ddd;
+  padding-top: 10px;
+}
+
+.laps li {
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.laps::-webkit-scrollbar {
+  width: 6px;
+}
+
+.laps::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+.laps::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .display {
+    font-size: 2rem;
+  }
+  button {
+    font-size: 0.9rem;
+    padding: 8px 14px;
+  }
+}
